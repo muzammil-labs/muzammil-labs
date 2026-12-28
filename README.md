@@ -8,7 +8,7 @@ Final-year B.Tech IT student at Lords Institute of Engineering and Technology, H
 - [**Record heat**](https://github.com/muzammil-labs/record-heat-monitors): do artificial extrapolation tests predict how demand forecasts behave at record heat and cold? Pre-registered, 12 US grid operators. Preprint, not peer reviewed. [DOI 10.5281/zenodo.25188115](https://doi.org/10.5281/zenodo.25188115) · [PDF](https://github.com/muzammil-labs/record-heat-monitors/blob/main/paper/latex/paper.pdf)
 - **PakkaLabel**: co-authored paper, accepted at RCETE 2026, CBIT Hyderabad.
 
-For both preprints I chose the question, approved the design and each stage, and decided what was made public and when. I used Claude (Anthropic) as an assistant for the code, analyses and drafting.
+Each preprint has a short "Use of AI" note on the AI tools used (Claude, Anthropic).
 
 ## Projects
 
