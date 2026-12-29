@@ -21,4 +21,4 @@ Each preprint has a short "Use of AI" note on the AI tools used (Claude, Anthrop
 
 ## Contact
 
-mohdmuzammil.dev@gmail.com · [LinkedIn](https://www.linkedin.com/in/mohammed-muzammil-a02205331)
+mohdmuzammil.dev@gmail.com · [LinkedIn](https://www.linkedin.com/in/mohammed-muzammil-a02205331) · ORCID [0009-0003-6272-1575](https://orcid.org/0009-0003-6272-1575)
