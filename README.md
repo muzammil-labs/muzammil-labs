@@ -1,6 +1,6 @@
 # Mohammed Muzammil
 
-Final-year B.Tech IT student at Lords Institute of Engineering and Technology, Hyderabad. I work on a simple question: does a model's estimated error hold where the model is actually used?
+Final-year B.E. Information Technology student at Lords Institute of Engineering and Technology, Hyderabad. I work on a simple question: does a model's estimated error hold where the model is actually used?
 
 ## Research
 
